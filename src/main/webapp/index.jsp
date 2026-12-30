@@ -30,6 +30,61 @@ footer{padding:48px 0 22px}.footer-grid{display:grid;grid-template-columns:2fr 1
 html[data-theme="dark"]{color-scheme:dark;--ink:#eef1e8;--muted:#a5ad9b;--paper:#11150f;--line:#30382b;--panel:#1b2118;--brand:#c7f36b;--brand2:#a6d943;--shadow:0 18px 45px #0007}
 html[data-theme="dark"] body{background:var(--paper);color:var(--ink)}html[data-theme="dark"] header{background:#11150fee;border-color:var(--line)}html[data-theme="dark"] nav{color:#b7c0ad}html[data-theme="dark"] .search,html[data-theme="dark"] .icon-btn,html[data-theme="dark"] .sort{background:#1b2118;color:var(--ink);border-color:#3b4633}html[data-theme="dark"] .category,html[data-theme="dark"] .product,html[data-theme="dark"] .review{background:#1b2118;border-color:#30382b}html[data-theme="dark"] .filter{color:#c1c9b8;border-color:#3b4633}html[data-theme="dark"] .filter.active,html[data-theme="dark"] .filter:hover{background:var(--brand);color:#171a16;border-color:var(--brand)}html[data-theme="dark"] .benefit{border-color:var(--line)}html[data-theme="dark"] .deal{background:#29351e}html[data-theme="dark"] .deal-copy p{color:#c1cbb5}html[data-theme="dark"] .time{background:#39452e;color:#f4f7ed}html[data-theme="dark"] .mobile-nav{background:#1b2118;border-color:var(--line)}html[data-theme="dark"] .mobile-nav a{color:#eef1e8}html[data-theme="dark"] .review blockquote{color:#c1c9b8}html[data-theme="dark"] .footer-bottom{border-color:var(--line)}html[data-theme="dark"] .footer-about p,html[data-theme="dark"] .footer-col a{color:#a5ad9b}html[data-theme="dark"] .empty{background:#1b2118;border-color:var(--line);color:#a5ad9b}html[data-theme="dark"] .toast{background:var(--brand);color:#171a16}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Fresh 2027 visual direction: soft-lilac canvas, indigo accents, rounded editorial cards. */
+:root{--ink:#201d35;--muted:#77748d;--paper:#f6f4fc;--line:#e7e2f2;--brand:#c9b8ff;--brand2:#7661d8;--panel:#fff;--shadow:0 20px 55px #33266d16;--max:1320px}
+body{background:radial-gradient(ellipse at 8% 0%,#eee8ff 0,transparent 34%),var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}
+.container{width:min(var(--max),calc(100% - 64px))}
+.announcement{background:#292344;color:#fff;padding:11px 14px}.offer-headline span{color:#d8caff}.offer-cta{border-radius:30px;border-color:#c9b8ff}.offer-cta:hover{background:#c9b8ff;color:#292344}
+header{background:#f8f6fdf0;border-bottom:1px solid #e8e2f3}.header{height:84px}
+.brand{font-size:24px;letter-spacing:-1.6px}.brand i{background:linear-gradient(135deg,#7661d8,#a994f5);color:#fff;border-radius:12px;width:40px;height:40px}
+.brand em{color:#7661d8}
+nav{color:#615b79}nav a:hover{color:#7661d8}
+.search{border-radius:30px;background:#fff;border-color:#e5def2;height:43px}.icon-btn{border-radius:50%;background:#fff;border-color:#e5def2}
+.icon-btn:hover{background:#7661d8;color:#fff;border-color:#7661d8}.count{background:#7661d8;color:#fff;border-radius:50%}
+.hero{padding:30px 0 0}.hero-panel{min-height:590px;border-radius:26px;background:#292344;box-shadow:0 28px 65px #29234424}
+.hero-panel:before{background:linear-gradient(90deg,#211b3df5 0%,#292344c9 45%,#29234418 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.hero-copy{padding:76px 7%}.eyebrow{color:#d8caff}.eyebrow:before{background:#bba7ff}
+.hero h1{font-size:clamp(50px,7.7vw,98px);letter-spacing:-6px;text-transform:none}.hero h1 span{color:#c9b8ff}
+.hero p{font-size:14px;color:#e2ddef}.btn{border-radius:30px;padding:15px 23px}.primary{background:#c9b8ff;color:#292344}.primary:hover{background:#e0d6ff}
+.hero-note strong{color:#d8caff}
+.benefits{padding:22px 0 30px}.benefit{border:0;padding:10px 20px}.benefit i{background:#eee9fb;color:#7661d8;border-radius:12px;width:44px;height:44px}
+.section{padding:64px 0}.kicker{color:#7661d8}.section h2{font-size:clamp(29px,3.8vw,45px);letter-spacing:-2px;text-transform:none}
+.link{border-color:#a994f5}
+.categories{gap:13px}.category{border:1px solid #ebe6f5;border-radius:17px;padding:21px 15px;box-shadow:0 7px 25px #33266d08}.category:hover{border-color:#bba7ff;box-shadow:var(--shadow);transform:translateY(-5px)}
+.category i{background:#eee9fb;color:#7661d8;border-radius:13px;width:48px;height:48px}
+.toolbar{margin-bottom:21px}.filter{border-radius:30px;border-color:#e0d9ed;padding:9px 16px}.filter.active,.filter:hover{background:#7661d8;border-color:#7661d8;color:#fff}
+.sort{border-radius:30px;background:#fff;border-color:#e5def2;padding:10px 15px}
+.products{gap:16px}.product{border:1px solid #ebe6f5;border-radius:17px;box-shadow:0 8px 28px #33266d09}.product:hover{border-color:#c8b8f3;box-shadow:0 22px 45px #33266d19;transform:translateY(-6px)}
+.photo{height:275px;background:#f0edf8}.photo img{transition:transform .65s}.tag{background:#7661d8;color:#fff;border-radius:20px;padding:7px 11px}.tag.sale{background:#292344;color:#fff}.wish{border-radius:50%;box-shadow:0 5px 15px #201d3512}.wish.on{color:#7661d8}
+.info{padding:16px}.cat{color:#8b80ac}.name{font-size:12px}.rating{color:#a18aeb}.price{font-size:18px;color:#292344}.add{border-radius:30px;background:#292344;border-color:#292344;padding:12px}.add:hover{background:#7661d8;border-color:#7661d8;color:#fff}
+.empty{border-radius:16px}
+.editorial{gap:16px}.editorial-card{height:355px;border-radius:20px}.editorial-card:after{background:linear-gradient(0deg,#211b3de8,transparent 75%)}.editorial-copy small{color:#d8caff}.editorial-copy h3{text-transform:none;font-size:32px}
+.deal{background:linear-gradient(135deg,#e9e2ff,#dcd2fa);border-radius:22px;min-height:370px}.deal-copy h2{text-transform:none;letter-spacing:-2.5px}.deal-copy p{color:#625a7c}.time{border-radius:10px;background:#fff}.deal-photo img{min-height:370px;object-fit:cover}
+.reviews{gap:16px}.review{border:1px solid #ebe6f5;border-radius:17px;padding:25px;box-shadow:0 8px 28px #33266d08}.stars{color:#a18aeb}.review blockquote{font-size:12px;color:#68647a}
+.newsletter{background:linear-gradient(120deg,#292344,#51427f);border-radius:22px;padding:48px 5%}.newsletter input{border-radius:30px;background:#39315c;border-color:#65578d}.newsletter .kicker{color:#d8caff}
+footer{padding-top:55px}.footer-col a:hover{color:#7661d8}
+.toast{background:#292344;color:#fff;border-radius:12px}
+html[data-theme="dark"]{--ink:#f2effb;--muted:#aaa3c0;--paper:#14111f;--line:#342d49;--brand:#c9b8ff;--brand2:#a994f5;--panel:#201b30;--shadow:0 20px 55px #0005}
+html[data-theme="dark"] body{background:radial-gradient(ellipse at 8% 0%,#29203e 0,transparent 35%),var(--paper);color:var(--ink)}
+html[data-theme="dark"] header{background:#171321ed;border-color:#342d49}
+html[data-theme="dark"] nav{color:#c4bdd8}
+html[data-theme="dark"] .search,html[data-theme="dark"] .icon-btn,html[data-theme="dark"] .sort{background:#201b30;color:var(--ink);border-color:#423858}
+html[data-theme="dark"] .category,html[data-theme="dark"] .product,html[data-theme="dark"] .review{background:#201b30;border-color:#342d49}
+html[data-theme="dark"] .category i{background:#34294e;color:#d8caff}
+html[data-theme="dark"] .filter{color:#d2cbe2;border-color:#423858}
+html[data-theme="dark"] .filter.active,html[data-theme="dark"] .filter:hover{background:#a994f5;color:#211b3d;border-color:#a994f5}
+html[data-theme="dark"] .price{color:#f2effb}
+html[data-theme="dark"] .deal{background:linear-gradient(135deg,#302747,#3c3157)}
+html[data-theme="dark"] .deal-copy p{color:#d0c8df}
+html[data-theme="dark"] .time{background:#211b31;color:#f2effb}
+html[data-theme="dark"] .mobile-nav{background:#201b30;border-color:#342d49}
+html[data-theme="dark"] .mobile-nav a{color:#f2effb}
+html[data-theme="dark"] .review blockquote{color:#c4bdd8}
+html[data-theme="dark"] .footer-about p,html[data-theme="dark"] .footer-col a{color:#aaa3c0}
+html[data-theme="dark"] .empty{background:#201b30;border-color:#423858;color:#aaa3c0}
+@media(max-width:720px){.container{width:calc(100% - 30px)}.hero-panel{border-radius:20px;min-height:455px}.hero h1{font-size:clamp(45px,12vw,66px);letter-spacing:-3px}.section{padding:43px 0}.photo{height:clamp(150px,43vw,220px)}.editorial-card{height:255px}.deal{border-radius:18px}.deal-photo{height:230px}.newsletter{border-radius:18px}}
+
 </style>
 </head>
 <body>
