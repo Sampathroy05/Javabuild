@@ -99,7 +99,7 @@ html[data-theme="dark"] .empty{background:#201b30;border-color:#423858;color:#aa
 \n</style>
 </head>
 <body>
-<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker"><i class="fa-solid fa-sparkles"></i> EXCLUSIVE WELCOME OFFER</span><strong class="offer-headline">GET <span>70% OFF</span></strong><span class="offer-subline">ON YOUR FIRST ORDER</span><a class="offer-cta" href="#products">SHOP NOW <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first NexusShop order · Limited-time offer</span></div>
+<div class="announcement" role="region" aria-label="First order promotion"><span class="offer-kicker"><i class="fa-solid fa-sparkles"></i> EXCLUSIVE WELCOME OFFER</span><strong class="offer-headline">GET <span>60% OFF</span></strong><span class="offer-subline">ON YOUR FIRST ORDER</span><a class="offer-cta" href="#products">SHOP NOW <i class="fa-solid fa-arrow-right"></i></a><span class="offer-fineprint">Your first NexusShop order · Limited-time offer</span></div>
 <header><div class="container header">
 <button class="icon-btn menu" id="menuToggle" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
 <a class="brand" href="#top"><i class="fa-solid fa-n"></i><span>Nexus<em>Shop.</em></span></a>
